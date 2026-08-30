@@ -1,0 +1,42 @@
+{
+ "tier": "roost",
+ "createdAt": "2026-08-20T15:04:44.656Z",
+ "units": {
+  "USDC": 5000,
+  "AAPL": 3.156532088967336,
+  "SPY": 5.208064428355526
+ },
+ "lastRebalance": 1787238284663,
+ "journal": [
+  {
+   "at": "2026-08-20T15:04:44.663Z",
+   "event": "INIT",
+   "usd": 10000,
+   "prices": {
+    "USDC": 1,
+    "AAPL": 316.19333745677886,
+    "SPY": 767.9361027534082
+   }
+  },
+  {
+   "at": "2026-08-20T15:04:44.663Z",
+   "event": "REBALANCE",
+   "reason": "initial-allocation",
+   "nav": 10000,
+   "legs": [
+    {
+     "side": "BUY",
+     "t": "AAPL",
+     "usd": 1000,
+     "costBps": 19.25584
+    },
+    {
+     "side": "BUY",
+     "t": "SPY",
+     "usd": 4000,
+     "costBps": 1.3482500000000002
+    }
+   ]
+  }
+ ]
+}

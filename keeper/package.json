@@ -1,0 +1,2 @@
+{ "name": "kestrel-keeper", "private": true, "type": "module", "scripts": { "test": "node --test test/*.test.mjs", "paper": "node index.mjs paper", "tick": "node index.mjs tick", "run": "node index.mjs run" },
+  "dependencies": { "@solana/web3.js": "^1.95.0", "@solana/spl-token": "^0.4.9", "@coral-xyz/anchor": "^0.31.1" } }
